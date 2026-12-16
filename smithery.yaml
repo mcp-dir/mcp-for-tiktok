@@ -1,0 +1,36 @@
+# Smithery configuration for MCP for TikTok
+# Schema: https://smithery.ai/docs/build/project-config
+# Remote HTTP MCP — server hosted at https://api.mcp.ai/p_tiktok_official
+
+name: mcp-for-tiktok
+displayName: "MCP for TikTok"
+description: >
+  Conecte a sua conta TikTok ao Claude, ChatGPT, Cursor ou ao seu agente pela API oficial do TikTok. Entre com o login do TikTok (a senha nunca passa pela mcp.ai); o agente lê métricas do perfil e de cada vídeo, lê os comentários, sugere respostas que você aprova e oculta spam. Publicar vídeo e carrossel de fotos e o webhook de comentário novo estão em beta. Hospedado: uma URL, nada para instalar.
+
+version: 0.1.0
+license: MIT
+homepage: https://github.com/mcp-dir/mcp-for-tiktok
+repository: https://github.com/mcp-dir/mcp-for-tiktok
+
+tags:
+  - tiktok
+  - social-media
+  - analytics
+  - comments
+  - creator-tools
+  - content
+  - marketing
+
+# Remote HTTP MCP — sem startCommand local (servidor já hospedado)
+startCommand:
+  type: http
+  url: https://api.mcp.ai/p_tiktok_official
+
+auth:
+  type: oauth2
+  resourceMetadataUrl: https://api.mcp.ai/p_tiktok_official/.well-known/oauth-protected-resource
+  fallback:
+    type: agent-auth
+    description: >
+      Para clientes sem OAuth 2.1. O agente expõe uma tool authenticate(token).
+      Usuário gera o JWT em https://app.mcp.ai/agent-auth e cola no chat.
