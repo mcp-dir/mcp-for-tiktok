@@ -14,6 +14,10 @@ Connect your own TikTok account to Claude, ChatGPT, Cursor or your own agent thr
 - 🔑 **TikTok sign-in**: no developer app of your own, access renews automatically
 - 🌐 **Mirrored REST API** for your backend, on top of MCP
 
+## TikTok Ads
+
+Ad accounts live in a separate MCP, the **TikTok Ads MCP** ([mcp.ai/tiktok_ads](https://mcp.ai/tiktok_ads)): spend, CTR, CPC, conversions and cost per conversion by campaign, ad group or ad, and pausing or changing budgets with your confirmation. It does not create campaigns or creatives. Waitlist open.
+
 [Versão em português](README.pt.md) · [Full docs (PT-BR)](docs/) · [Agent skill](skills/)
 
 ---

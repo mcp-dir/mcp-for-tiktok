@@ -14,6 +14,10 @@ Conecte a sua conta TikTok ao Claude, ChatGPT, Cursor ou ao seu agente pela API 
 - 🔑 **Login do TikTok**: sem app de desenvolvedor próprio, o acesso se renova sozinho
 - 🌐 **API REST espelhada** para o seu backend, além do MCP
 
+## TikTok Ads
+
+As contas de anúncio ficam num MCP separado, o **TikTok Ads MCP** ([mcp.ai/tiktok_ads](https://mcp.ai/tiktok_ads)): gasto, CTR, CPC, conversões e custo por conversão por campanha, conjunto ou anúncio, e pausar ou mudar orçamento com a sua confirmação. Não cria campanha nem criativo. Lista de espera aberta.
+
 [English version](README.md) · [Documentação completa](docs/) · [Skill pra agentes](skills/)
 
 ---
